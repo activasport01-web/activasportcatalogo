@@ -184,7 +184,10 @@ export default function ProductView({ producto, productosRelacionados }: Product
         tallaSeleccionada = variantesTallas[selectedVariantIndex].rango
     }
 
+    // El link del modelo va primero: WhatsApp arma la vista previa (foto + nombre) con el primer link.
+    // Dominio fijo (como en sitemap.ts) porque este texto también se genera en el servidor, sin window.
     const whatsappTexto = `Hola Activa Sport, me interesa este modelo:
+🔗 *Ver modelo:* https://activasportbo.com/producto/${producto.id}
 📸 *Foto:* ${selectedImage}
 
 👟 *Modelo:* ${producto.nombre}
