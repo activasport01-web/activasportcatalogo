@@ -88,7 +88,7 @@ export default function PromoCarousel() {
 
     const handleConsultar = (promo: Promocion) => {
         const message = `Hola Activa Sport, me interesa esta promoción: ${promo.titulo}`
-        const url = `https://api.whatsapp.com/send?phone=59163448209&text=${encodeURIComponent(message)}`
+        const url = `https://api.whatsapp.com/send?phone=59173643433&text=${encodeURIComponent(message)}`
         window.open(url, '_blank', 'noopener,noreferrer')
     }
 
